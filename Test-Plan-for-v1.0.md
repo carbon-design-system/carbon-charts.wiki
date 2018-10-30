@@ -1,4 +1,4 @@
-## High-level Process:
+## High-level list of testable processes:
 1. Data processing & Render
 2. Tooltips
 3. Legend filters
