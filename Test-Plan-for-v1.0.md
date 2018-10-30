@@ -1,0 +1,2 @@
+Quick Ideas of testable items:
+1. Providing multiple datasets for Pie & Donut (shouldn't work, and in fact will break legend filtering, ideal behaviour would be to not render the chart an display a `console.warn`)
