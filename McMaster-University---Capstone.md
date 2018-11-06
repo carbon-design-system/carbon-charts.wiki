@@ -1,22 +1,3 @@
----
-author:
-- |
-    McMaster University\
-    Group 18\
-    Darsi Anandarajah\
-    Justin Licari\
-    Eliad Moosavi\
-    Thomas Mullen\
-    Richard Zhang\
-title: 'Carbon Charts: Software Requirements Specification\'
----
-
-  **Date**           **Version**   **Notes**
-  ------------------ ------------- -------------------------
-  October 30, 2018   1.0           Created document, REV-0
-
-  : **Revision History**
-
 Introduction
 ============
 
