@@ -239,7 +239,7 @@ values as a chart.\
 displayed.\
 **Rational:** Basic functionality.\
 **Fit Criterion:** For all charts types, the test data can be rendered.\
-**Stakeholders:** Application Developers, IBM Canada Ltd\
+**Stakeholders:** Application Developers, IBM Canada Ltd
 
 **Requirement \#: FN-3**\
 **Description:** Subsection colours must match the colour corresponding
@@ -249,7 +249,7 @@ without requiring text.\
 **Fit Criterion:** Visual confirmation of rendered test data and
 legend.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: FN-4**\
 **Description:** All data points in axis charts must be directly
@@ -260,7 +260,7 @@ value.\
 corresponding axis values.\
 **Fit Criterion:** Visual confirmation of rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: FN-5**\
 **Description:** The user has the option to save a graph as an SVG
@@ -268,7 +268,7 @@ image.\
 **Rational:** Allows the user to export the graph without requiring them
 to use a screenshot tool.\
 **Fit Criterion:** SVG image is visually similar to rendered graph.\
-**Stakeholders:** Application Users\
+**Stakeholders:** Application Users
 
 **Requirement \#: FN-6**\
 **Description:** Library must respect The right-to-left preference in a
@@ -276,7 +276,7 @@ user's browser and display text right-to-left.\
 **Rational:** Not all users read left-to-right.\
 **Fit Criterion:** All other requirements are met when rendering text
 right-to-left.\
-**Stakeholders:** Application Users\
+**Stakeholders:** Application Users
 
 **Requirement \#: FN-7**\
 **Description:** The developer shall bell able to specify a rectangular
@@ -286,7 +286,7 @@ data to the user.\
 **Fit Criterion:** Visual confirmation of rendered test data with a
 threshold.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: FN-8**\
 **Description:** The user can adjust the graph viewpoints, making data
@@ -296,7 +296,7 @@ should remain where they are.\
 explored from multiple viewpoints.\
 **Fit Criterion:** The user can zoom and scroll the rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: FN-9**\
 **Description:** The developer can disable any visual elements of the
@@ -305,7 +305,7 @@ software for their application.\
 the application.\
 **Fit Criterion:** Given any visual element, it can be removed by the
 developer.\
-**Stakeholders:** Application Developers\
+**Stakeholders:** Application Developers
 
 **Requirement \#: FN-10**\
 **Description:** The users ability to resize any chart should be limited
@@ -315,7 +315,7 @@ believe is appropriate for the data.\
 **Fit Criterion:** If a minimum or maximum scale size limit is enabled
 on a chart rendering the test data, a user cannot scale past that
 limit.\
-**Stakeholders:** Application Developers\
+**Stakeholders:** Application Developers
 
 **Requirement \#: FN-11**\
 **Description:** Transitions made by selecting legend items should
@@ -325,7 +325,7 @@ selected data sets.\
 This is a common problem in charting applications.\
 **Fit Criterion:** All test data is still visible after a transition,
 unless it was explicitly hidden.\
-**Stakeholders:** Application Users, Application Developers\
+**Stakeholders:** Application Users, Application Developers
 
 Bar Chart : Stack and Grouped
 -----------------------------
@@ -336,7 +336,7 @@ originate from an x axis, and stretch upward.\
 **Rational:** Definition of a correct bar chart.\
 **Fit Criterion:** Visual confirmation of rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: FN-13**\
 **Description:** Data can be rendered as multiple series of stacked
@@ -345,7 +345,7 @@ upward.\
 **Rational:** Definition of a correct stacked bar chart.\
 **Fit Criterion:** Visual confirmation of rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 Circle Charts : Pie, Donut and Bubble
 -------------------------------------
@@ -357,7 +357,7 @@ separate requirement) Each subsection is assigned a different colour.\
 **Rational:** Definition of a correct pie chart.\
 **Fit Criterion:** Visual confirmation of rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: FN-15**\
 **Description:** Data can be rendered as a circle is divided into
@@ -366,7 +366,7 @@ assigned a different colour.\
 **Rational:** Definition of a correct donut chart.\
 **Fit Criterion:** Visual confirmation of rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 ### Pie and Donut Charts
 
@@ -377,7 +377,7 @@ donut chart.\
 **Rational:** Definition of a correct axis chart.\
 **Fit Criterion:** Visual confirmation of rendered test data and axis.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: FN-17**\
 **Description:** The maximum number of subsections in a pie or donut
@@ -388,7 +388,7 @@ are only 7 subsections.\
 **Fit Criterion:** Visual confirmation of rendered test data with \<7,
 7, and \>7 subsections.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: FN-18**\
 **Description:** Each data point in a pie or donut chart is displayed
@@ -398,7 +398,7 @@ the sum of all data points.\
 to fit the available display area.\
 **Fit Criterion:** Visual confirmation of rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 ### Bubble Charts
 
@@ -409,7 +409,7 @@ subsections must be one consistent colour.\
 **Rational:** Definition of a correct bubble chart.\
 **Fit Criterion:** Visual confirmation of rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 Line Chart
 ----------
@@ -420,7 +420,7 @@ y grid, connected by a line.\
 **Rational:** Definition of a correct line chart.\
 **Fit Criterion:** Visual confirmation of rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 Area Chart
 ----------
@@ -431,7 +431,7 @@ the x and y axis. Individual subsections must be one consistent colour.\
 **Rational:** Definition of a correct area chart.\
 **Fit Criterion:** Visual confirmation of rendered test data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 Hardware Requirements
 ---------------------
@@ -442,14 +442,14 @@ including temperature, pressure, and proximity.and is displayed using
 the charts.\
 **Fit Criterion:** Data recorded by the sensors accurately reflects the
 demonstration environment.\
-**Stakeholders:** Application Users\
+**Stakeholders:** Application Users
 
 **Requirement \#: FN-23** (Hardware)\
 **Description:** The hardware component can transfer data to the display
 device and the data is displayed using the software's charts.\
 **Fit Criterion:** Demonstration data from the hardware component is
 accurately displayed in a chart.\
-**Stakeholders:** Application Users\
+**Stakeholders:** Application Users
 
 Non-Functional
 ==============
@@ -462,7 +462,7 @@ Look and Feel
 **Rational:** Jittery animations can interfere with data
 interpretation.\
 **Fit Criterion:** Visual affirmation of rendered and animated test
-data. **Stakeholders:** Application Users\
+data. **Stakeholders:** Application Users
 
 **Requirement \#: LF-2**\
 **Description:** Color Maps or the palettes used should adhere to IBM
@@ -470,7 +470,7 @@ design color specs separating palettes by standard qualitative and high
 contrast qualitative.\
 **Rational:**IBM Design guidelines and defined coloring principles.\
 **Fit Criterion:** Visual affirmation of rendered test data.\
-**Stakeholders:** Application Developers and Users\
+**Stakeholders:** Application Developers and Users
 
 **Requirement \#: LF-3**\
 **Description:** X-axis must always be positioned at the bottom of the
@@ -478,14 +478,14 @@ chart with the labels rotated - by default and aligned to the right of
 the y-axis.\
 **Rational:** IBM Design guidelines and defined coloring principles.\
 **Fit Criterion:** Visual affirmation of rendered test data.\
-**Stakeholders:** Application Developers and Users\
+**Stakeholders:** Application Developers and Users
 
 **Requirement \#: LF-4**\
 **Description:** Y-axis must display no more than 6-digit metrics on a
 single axis. Separate multiple metric title labels with commas.\
 **Rational:** IBM Design guidelines and defined coloring principles.\
 **Fit Criterion:** Visual affirmation of rendered test data.\
-**Stakeholders:** Application Developers and Users\
+**Stakeholders:** Application Developers and Users
 
 Usability
 ---------
@@ -498,7 +498,7 @@ labels and values corresponding to the element.\
 range of users, including visually impaired individuals.\
 **Fit Criterion:** The rendered test data can be fully interpreted using
 JAWS screenreader.\
-**Stakeholders:** Application Users, IBM Canada Ltd\
+**Stakeholders:** Application Users, IBM Canada Ltd
 
 **Requirement \#: USB-2**\
 **Description:** Charts and legends should be able to render using
@@ -508,7 +508,7 @@ impaired individuals, including individuals with colour blindness.
 Legend items should also follow the same logic.\
 **Fit Criterion:** The rendered test data can be fully interpreted in
 black-and-white.\
-**Stakeholders:** Application Users, IBM Canada Ltd\
+**Stakeholders:** Application Users, IBM Canada Ltd
 
 Safety
 ------
@@ -532,7 +532,7 @@ Performance
 times.\
 **Fit Criterion:** The compiled bundle size must be less than 150kb,
 including compression.\
-**Stakeholders:** Application Users\
+**Stakeholders:** Application Users
 
 **Requirement \#: PERF-2**\
 **Description:** The render time of charts should be short.\
@@ -540,7 +540,7 @@ including compression.\
 render.\
 **Fit Criterion:** The render time of a chart inside the expected data
 range should be 50ms without animations, and 800ms with animations.\
-**Stakeholders:** Application Users\
+**Stakeholders:** Application Users
 
 **Requirement \#: PERF-2**\
 **Description:** The software should not use a large amount of volatile
@@ -549,14 +549,14 @@ memory.\
 struggle with memory shortages due to the software.\
 **Fit Criterion:** The volatile memory footprint of the software does
 not exceed 3mB while rendering the test data.\
-**Stakeholders:** Application Users\
+**Stakeholders:** Application Users
 
 **Requirement \#: PERF-3** (Hardware)\
 **Description:** The hardware component records data values at a
 frequency of at least $100ms^{-1}$.\
 **Rational:** The data should be refreshed often enough that two chart
 refresh cycles do not pass without new data.\
-**Stakeholders:** Application Users\
+**Stakeholders:** Application Users
 
 Installability
 --------------
@@ -567,7 +567,7 @@ Installability
 struggle with memory shortages due to the software.\
 **Fit Criterion:** The command npm install carbon-charts is sufficient
 to install the software.\
-**Stakeholders:** Application Developers\
+**Stakeholders:** Application Developers
 
 Operational
 -----------
@@ -579,7 +579,7 @@ supports Node.js.\
 when deciding to use the software.\
 **Fit Criterion:** No operating system with at least %2 market share is
 unsupported.\
-**Stakeholders:** Application Developers\
+**Stakeholders:** Application Developers
 
 **Requirement \#: OP-2**\
 **Description:** The software is fully supported by all Tier A
@@ -587,7 +587,7 @@ browsers.\
 **Rational:** Users with common browsers should not encounter issues.\
 **Fit Criterion:** None of the defined Tier A browsers are unsupported.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: OP-3**\
 **Description:** The software is partially supported by all Tier B
@@ -597,7 +597,7 @@ uncommon browsers in order to avoid excluding users.\
 **Fit Criterion:** All Tier B browsers can at least display the test
 data.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 Security
 --------
@@ -610,7 +610,7 @@ a dependency.\
 **Fit Criterion:** No warnings should be present when the software is
 scanned using NPM's Node Security Platform.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 **Requirement \#: SEC-2**\
 **Description:** The software must not make any external HTTP requests.\
@@ -619,7 +619,7 @@ surface.\
 **Fit Criterion:** No form of HTTP request code should be present in the
 software.\
 **Stakeholders:** Application Users, Application Developers, IBM Canada
-Ltd\
+Ltd
 
 Legal
 -----
@@ -631,7 +631,7 @@ requirements.\
 encountering legal issues.\
 **Fit Criterion:** Review and approval of the final software by IBM's
 legal process.\
-**Stakeholders:** IBM Canada Ltd\
+**Stakeholders:** IBM Canada Ltd
 
 **Requirement \#: LGL-2**\
 **Description:** The software must conform to IBM's Open Source
@@ -639,14 +639,14 @@ Guidelines.\
 **Rational:** IBM should be able to use the software without
 encountering conflicts with their guidelines.\
 **Fit Criterion:** Review and approval of the final software by IBM.\
-**Stakeholders:** IBM Canada Ltd\
+**Stakeholders:** IBM Canada Ltd
 
 **Requirement \#: LGL-3**\
 **Description:** All dependencies and imported code must be compatible
 with the MIT License.\
 **Rational:** The software is to be licensed as MIT.\
 **Fit Criterion:** All used code has a MIT-compatible license.\
-**Stakeholders:** Application Developers, IBM Canada Ltd\
+**Stakeholders:** Application Developers, IBM Canada Ltd
 
 Open Issues
 ===========
