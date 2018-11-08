@@ -1,3 +1,11 @@
+Authors
+===========
+Darsi Anandarajah
+Justin Licari 
+Eliad Moosavi
+Thomas Mullen
+Richard Zhang
+
 Introduction
 ============
 
