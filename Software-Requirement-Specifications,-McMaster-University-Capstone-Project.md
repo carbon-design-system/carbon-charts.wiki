@@ -18,8 +18,7 @@ constraints under which the library must operate and conform to. This
 document will serve as a complete declaration of the data visualization
 library in development and is intended for stakeholders and the library
 developers, Group 18. The audience includes the stakeholders, Dr.
-Wassyng, Nicholas Annable, Joshua Barkovic, Spencer Deevy, Viktor
-Smirnov and any potential developers.
+Wassyng, McMaster University and any potential developers.
 
 Project Drivers
 ===============
