@@ -212,15 +212,6 @@ Relevant Facts and Assumptions
 -   It is assumed that developers will use library functions correctly,
     and pass in the correct data types within the correct data range.
 
-Context Diagrams
-----------------
-
-The following context diagram defines the boundaries of the system and
-the entities that act with it.
-
-![Context Diagram showing the bounds of the library in development.
-[]{label="fig:context"}](context.png){#fig:context}
-
 Functional
 ==========
 
