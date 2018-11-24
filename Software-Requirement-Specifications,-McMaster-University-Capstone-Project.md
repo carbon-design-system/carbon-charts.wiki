@@ -51,7 +51,7 @@ The proposed library merits the following benefits:
 
 -   Reuseability: The Carbon Charts library will allow for the use of
     its existing (stable and verified) visualization techniques within
-    the software development process of other internal IBM products,
+    the software development process of other internal IBM products.
 
 -   Extensibility: As an open-source project, the library is easily
     extensible and provides for change while minimizing the impact to
