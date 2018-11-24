@@ -153,10 +153,6 @@ Constraints
     to 10 hours per week. Team members may opt to exceed this limit, but
     it is not required.
 
-### Budget Constraints
-
--   \$750 CAD is the budget constraint imposed on us by the assigment.
-
 Off-The-Shelf Solutions
 =======================
 
